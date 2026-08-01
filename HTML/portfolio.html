@@ -1,0 +1,231 @@
+<!--
+Dark theme portfolio for Aman Raj
+Updated with: Orange accent, dark UI, social links, skills, coming soon project
+Save as portfolio.html (already in canvas). Replace emails/links as needed.
+-->
+
+<!-- <!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Aman Raj — Portfolio</title>
+  <meta name="description" content="Aman Raj — Aspiring Web Developer | ICT Student" />
+  <style>
+    :root{
+      --bg:#070812;
+      --surface:#0d1117;
+      --muted:#9aa4b2;
+      --accent:#ff7a2d; /* orange */
+      --accent-2:#2bb7ff; /* subtle blue for contrast */
+      --glass:rgba(255,255,255,0.03);
+      --radius:12px;
+      font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+      color-scheme: dark;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;background:linear-gradient(180deg,#05060a 0%, #071021 100%);color:#e6eef8}
+    a{color:inherit;text-decoration:none}
+
+    header{max-width:1100px;margin:20px auto;padding:12px 20px;display:flex;align-items:center;justify-content:space-between}
+    .brand{display:flex;gap:14px;align-items:center}
+    .logo{width:56px;height:56px;border-radius:14px;background:linear-gradient(135deg,var(--accent),#ffb788);display:inline-grid;place-items:center;font-weight:800;color:#081018}
+    nav a{margin-left:16px;color:var(--muted);font-weight:600}
+
+    .container{max-width:1100px;margin:8px auto;padding:0 20px}
+
+    .hero{display:grid;grid-template-columns:1fr 340px;gap:28px;align-items:center;padding:18px;border-radius:16px;background:linear-gradient(180deg, rgba(255,255,255,0.01), transparent);box-shadow:0 8px 30px rgba(2,6,23,0.6)}
+    .intro h1{font-size:2.1rem;margin:0}
+    .intro h1 .name{color:var(--accent);filter:drop-shadow(0 6px 18px rgba(255,122,45,0.12))}
+    .lead{color:var(--muted);margin:12px 0;line-height:1.6}
+    .subline{margin-top:8px;font-weight:600}
+
+    .cta{margin-top:18px;display:flex;gap:12px}
+    .btn{background:linear-gradient(90deg,var(--accent), #ff9e67);border:none;padding:10px 14px;border-radius:12px;font-weight:700;cursor:pointer;color:#071018}
+    .ghost{background:transparent;border:1px solid rgba(255,255,255,0.04);padding:10px 14px;border-radius:12px;color:var(--muted)}
+
+    .card{background:var(--surface);padding:18px;border-radius:var(--radius);box-shadow:0 6px 18px rgba(2,6,23,0.6)}
+    .profile{display:flex;flex-direction:column;gap:12px;align-items:center;text-align:center}
+    .avatar{width:160px;height:160px;border-radius:18px;background:linear-gradient(180deg,#0f1720,#081018);display:grid;place-items:center;font-size:48px;color:var(--muted);border:1px solid rgba(255,255,255,0.02)}
+    .skill-list{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:8px}
+    .chip{padding:8px 10px;background:var(--glass);border-radius:999px;font-weight:700;color:var(--muted);font-size:0.95rem}
+
+    section{margin-top:26px}
+    h2{margin:0 0 12px}
+
+    .projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+    .project{padding:14px;border-radius:12px;background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);border:1px solid rgba(255,255,255,0.02)}
+    .project h3{margin:0 0 8px}
+    .project p{color:var(--muted);font-size:0.95rem}
+
+    .socials{display:flex;gap:12px;justify-content:center;margin-top:8px}
+    .icon{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:10px;background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);border:1px solid rgba(255,255,255,0.02)}
+
+    footer{max-width:1100px;margin:40px auto 60px;padding:0 20px;color:var(--muted);display:flex;justify-content:space-between;align-items:center}
+
+    /* subtle accents */
+    .accent-line{height:4px;width:60px;background:linear-gradient(90deg,var(--accent),var(--accent-2));border-radius:8px;margin-top:8px}
+
+    /* hover effects */
+    .project:hover{transform:translateY(-6px);transition:all 220ms ease}
+    .icon:hover{transform:translateY(-4px);box-shadow:0 8px 26px rgba(255,122,45,0.08);transition:all 180ms}
+
+    /* Responsive */
+    @media (max-width:920px){
+      .hero{grid-template-columns:1fr}
+      .avatar{width:120px;height:120px}
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="brand">
+    <div class="logo">AR</div>
+    <div>
+      <div style="font-weight:800">Aman Raj</div>
+      <div style="font-size:0.85rem;color:var(--muted)">Aspiring Web Developer • ICT Student</div>
+    </div>
+  </div>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main class="container">
+  <section class="hero">
+    <div class="intro">
+      <h1>Hi — I’m <span class="name">Aman Raj</span></h1>
+      <div class="lead">I’m a first-year ICT student passionate about web development. I love building clean and user-friendly websites.</div>
+      <div class="subline">I build clean and simple web experiences.</div>
+      <div class="accent-line"></div>
+
+      <div class="cta">
+        <a class="btn" href="#projects">View Projects</a>
+        <a class="ghost" href="#contact">Get in touch</a>
+      </div>
+
+      <pre style="color:var(--muted);margin-top:12px;background:transparent;border-left:3px solid rgba(255,255,255,0.02);padding-left:12px">/* HTML • CSS • C • Learning React • Git */</pre>
+    </div>
+
+    <aside class="card profile">
+      <div class="avatar">AR</div>
+      <div style="font-weight:700">Aman Raj</div>
+      <div style="color:var(--muted)">Aspiring Web Developer</div>
+
+      <div class="skill-list">
+        <div class="chip">HTML</div>
+        <div class="chip">CSS</div>
+        <div class="chip">C Language</div>
+      </div>
+
+      <div class="socials" style="margin-top:12px">
+        <a class="icon" href="https://www.linkedin.com/in/aman-raj-127491371" target="_blank" aria-label="LinkedIn">
+ 
+                <!- LinkedIn SVG
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4.98 3.5C4.98 4.88 3.86 6 2.48 6C1.1 6 0 4.88 0 3.5C0 2.12 1.12 1 2.5 1C3.88 1 4.98 2.12 4.98 3.5Z" fill="currentColor" opacity="0.9"/><path d="M0 8.98H5V24H0V8.98Z" fill="currentColor" opacity="0.9"/><path d="M7.5 8.98H12.1V11.03H12.17C12.93 9.88 14.6 8.65 17.06 8.65C22.18 8.65 24 11.92 24 16.9V24H19V17.7C19 15.78 18.98 13.48 16.36 13.48C13.72 13.48 13.34 15.64 13.34 17.57V24H7.5V8.98Z" fill="currentColor"/></svg>
+              </a>
+
+              <a class="icon" href="https://www.instagram.com/aman.rajx10" target="_blank" aria-label="Instagram">
+                <! Instagram SVG 
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 7.2A4.8 4.8 0 1 0 12 16.8 4.8 4.8 0 1 0 12 7.2zM21.8 7.2a1.2 1.2 0 1 1-2.4 0 1.2 1.2 0 0 1 2.4 0zM22 12c0-1.5-.04-3.02-.12-4.53-.08-1.2-.62-2.24-1.42-3.04C19.6 3.62 18.56 3.08 17.36 3c-1.51-.08-3.03-.12-4.53-.12S8.78 2.9 7.27 2.98C6.07 3.06 5.03 3.6 4.23 4.4 3.43 5.2 2.88 6.24 2.8 7.44 2.72 8.95 2.68 10.47 2.68 12s.04 3.05.12 4.56c.08 1.2.62 2.24 1.42 3.04.8.8 1.84 1.35 3.04 1.43 1.51.08 3.03.12 4.53.12s3.02-.04 4.53-.12c1.2-.08 2.24-.63 3.04-1.43.8-.8 1.35-1.84 1.43-3.04.08-1.51.12-3.03.12-4.53z" fill="currentColor"/></svg>
+              </a>
+            </div>
+
+            <div style="width:100%;margin-top:14px;display:flex;gap:8px;justify-content:center">
+              <a class="ghost" href="mailto:amanrajx10@gmail.com">amanrajx10@gmail.com</a>
+            </div>
+          </aside>
+        </section>
+
+        <section id="about">
+          <div class="card">
+            <h2>About</h2>
+            <p style="color:var(--muted)">I’m a first-year ICT student passionate about web development. I enjoy converting ideas into working projects and learning modern tools like React and Git. I build small, user-friendly interfaces while focusing on clean code and continuous learning.</p>
+          </div>
+        </section>
+
+        <section id="skills">
+          <h2>Skills</h2>
+          <div class="card" style="display:flex;gap:12px;flex-wrap:wrap">
+            <div style="flex:1;min-width:220px">
+              <h3>Core</h3>
+              <p style="color:var(--muted)">HTML, CSS, C Language</p>
+            </div>
+
+            <div style="flex:1;min-width:220px">
+              <h3>On the way</h3>
+              <p style="color:var(--muted)">Learning React • Git</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="projects">
+          <h2>Projects</h2>
+          <div class="projects">
+            <article class="project card">
+              <h3>Coming Soon</h3>
+              <p style="color:var(--muted)">I am building small projects while learning React and improving my JavaScript. Projects will be listed here soon — follow my GitHub for updates.</p>
+              <div style="margin-top:12px"><a class="ghost" href="https://github.com/" target="_blank">Visit GitHub</a></div>
+            </article>
+          </div>
+        </section>
+
+        <section id="contact">
+          <h2>Contact</h2>
+          <div class="card" style="display:flex;gap:18px;flex-wrap:wrap;align-items:center">
+            <div style="flex:1;min-width:260px">
+              <p style="color:var(--muted)">Want to collaborate or have questions? Reach out via email or LinkedIn and I’ll reply soon.</p>
+              <p style="margin-top:8px"><strong>Email:</strong> <a href="mailto:amanrajx10@gmail.com">amanrajx10@gmail.com</a></p>
+              <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/aman-raj-127491371" target="_blank">aman-raj-127491371</a></p>
+            </div>
+
+            <form style="flex:1;min-width:260px" onsubmit="send(event)">
+              <label style="display:block;margin-bottom:8px;color:var(--muted)">Name</label>
+              <input id="name" required style="width:100%;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.03);background:transparent;color:inherit" />
+              <label style="display:block;margin:12px 0 8px;color:var(--muted)">Message</label>
+              <textarea id="msg" required rows="4" style="width:100%;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.03);background:transparent;color:inherit"></textarea>
+              <div style="margin-top:10px"><button class="btn" type="submit">Send</button></div>
+            </form>
+          </div>
+        </section>
+
+      </main>
+
+      <footer>
+        <div>© <span id="year"></span> Aman Raj — Built with </div>
+        <div style="color:var(--muted)">Made with HTML • CSS • C</div>
+      </footer>
+
+      <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+        function send(e){
+          e.preventDefault();
+          const name = document.getElementById('name').value.trim();
+          const msg = document.getElementById('msg').value.trim();
+          if(!name || !msg) return alert('Please fill both fields');
+          const subject = encodeURIComponent('Portfolio Contact from ' + name);
+          const body = encodeURIComponent(msg + '
+
+      --\nSent from portfolio page');
+          window.location.href = `mailto:amanrajx10@gmail.com?subject=${subject}&body=${body}`;
+        }
+      </script>
+
+      </body>
+      </html>
+       -->
+      <!DOCTYPE html>
+      <html lang="en">
+      <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>portfolio</title>
+      </head>
+      <body>
+        <p> this is portfolio </p>
+        
+      </body>
+      </html>
